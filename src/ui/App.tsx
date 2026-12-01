@@ -115,7 +115,7 @@ export function App() {
               salon: {
                 customer: salon.customer,
                 wish: wishOpener(salon.customer.id),
-                checklist: salon.wish.requirements.map((requirement) => checklistLine(requirement, lengthLimit(salon.wish.part))),
+                checklist: salon.wish.requirements.map((requirement) => checklistLine(requirement, lengthLimit(salon.wish.part), salon.wish.part)),
                 level: salon.level,
                 difficulty: salon.difficulty,
                 /** Choosing a level starts a new wish for the same customer; 'auto' only changes how the level goes on. */
